@@ -1,6 +1,6 @@
 # Table of Contents
 1. [Download](#Download)
-2. [First Steps](#First Steps)
+2. [First Steps](#First-Steps)
 
 
 # Download
